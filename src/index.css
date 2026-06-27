@@ -1,0 +1,50 @@
+:root {
+  --primary-color: #0082f4;
+  --primary-padding: 32px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  outline: none;
+}
+
+button {
+  width: 100%;
+  max-width: 161px;
+  padding: 14px 30px;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  background: var(--primary-color);
+}
+
+p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 49px;
+  line-height: 130%;
+
+  span {
+    color: var(--primary-color);
+  }
+}

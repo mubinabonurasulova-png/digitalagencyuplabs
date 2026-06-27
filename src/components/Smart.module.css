@@ -1,0 +1,29 @@
+.text {
+  width: 100%;
+  max-width: 531px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+
+.btn {
+  display: flex;
+  gap: 16px;
+
+  a {
+    width: 100%;
+    max-width: 161px;
+    padding: 14px 30px;
+    border-radius: 10px;
+    border: 1px solid var(--primary-color);
+  }
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--primary-padding);
+  gap: 121px;
+}

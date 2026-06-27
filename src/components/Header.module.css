@@ -1,0 +1,19 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--primary-padding);
+}
+
+.links {
+  display: flex;
+  gap: 50px;
+
+  a {
+    color: black;
+  }
+}
+
+a:hover {
+  color: var(--primary-color);
+}
