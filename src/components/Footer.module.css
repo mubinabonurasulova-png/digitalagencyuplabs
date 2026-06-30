@@ -1,0 +1,57 @@
+h3 {
+  font-weight: 500;
+  font-size: 31.25px;
+  line-height: 100%;
+  color: var(--primary-color);
+}
+
+h4 {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+}
+
+form {
+  width: 100%;
+  max-width: 487px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  border: 1px solid var(--primary-color);
+  border-radius: 10px;
+
+  img {
+    margin-right: 10px;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: var(--primary-padding);
+}
+
+.div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.gradient {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: var(--primary-padding);
+  background: linear-gradient(#3937cede, #058aff);
+
+  button {
+    background: white;
+    color: var(--primary-color);
+  }
+}
